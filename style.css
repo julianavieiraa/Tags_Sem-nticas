@@ -1,0 +1,91 @@
+* {
+    /* border: 1px double rgb(118, 191, 199); */
+    background-color: rgb(208, 213, 209);
+  }
+
+body{
+    margin: 0 auto;
+    text-align: center;
+    
+}
+
+h1{
+    border: 2px solid rgb(156, 150, 89);
+    background-color: rgb(171, 208, 156);
+    display: inline-block;
+    padding: 8px 200px;
+    border: 1px solid;
+    border-radius: 30px;
+    color: darkgreen;
+}
+
+h3{
+    border: 2px solid rgb(156, 150, 89);
+    background-color: rgb(171, 208, 156);
+    display: inline-block;
+    padding: 4px 12px;
+    border: 1px solid;
+    border-radius: 30px;
+    color: darkgreen;
+    
+}
+
+h2{
+    border: 2px solid rgb(156, 150, 89);
+    background-color: rgb(171, 208, 156);
+    display: inline-block;
+    padding: 4px 12px;
+    border: 1px solid;
+    border-radius: 30px;
+    color: darkgreen;
+    
+}
+
+nav {
+    display: flex;
+    gap: 15px;
+    margin: 20px 0;
+            
+}
+
+nav a {
+    text-decoration: none;
+    font-weight: bold;
+    padding: 9px 20px;
+    border: 1px solid;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+ }
+
+nav a[href="#historia"] {
+    border-color: green;
+    color: green;
+ }
+
+nav a[href="#personagens"] {
+    border-color: green;
+    color: green;
+ }
+
+    nav a[href="#jogos"] {
+    border-color: green;
+    color: green;
+}
+
+       
+nav a:hover {
+    background-color: green;
+    color: white;
+}
+
+img {
+    border-radius: 20px;
+    /* border: 2px solid green; */
+}
+
+html {
+    background-image: url(https://preview.redd.it/8i685042jje51.jpg?auto=webp&s=7ffc296f4aaef9b38aaae8eca47516855718698f);
+    background-size: cover;
+    margin: 15%;
+    margin-bottom: 20%;
+}
